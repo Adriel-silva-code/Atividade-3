@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Radar </title>
+</head>
+<body>
+    <!-- Elaborar um programa que leia a velocidade permitida em uma estrada e
+    a velocidade de um condutor. Se a velocidade for inferior ou igual à
+    permitida, exiba “Sem Multa”. Se a velocidade for de até 20% maior que a
+    permitida, exiba “Multa Leve”. E, se a velocidade for superior a 20% da
+    velocidade permitida, exiba “Multa Grave” -->
+    
+    <img src="../img/img.png" alt="calculo">
+    <h1>Radar de Velocidade</h1>
+    <input type="number" id="velocidadePermitida" placeholder="Velocidade Permitida">
+    <input type="number" id="velocidadeCondutor" placeholder="Velocidade do Condutor">
+    <button onclick="verificarMulta()">Verificar Multa</button>
+    <p id="resultado"></p>
+
+    <script src="radar.js"></script>
+</body>
+</html>

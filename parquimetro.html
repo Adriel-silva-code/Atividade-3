@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Parquimetro </title>
+</head>
+<body>
+    <!-- Elaborar um programa para simular um parquímetro, o qual leia o valor
+    de moedas depositado em um terminal de estacionamento rotativo. O
+    programa deve informar o tempo de permanência do veículo no local e o
+    troco (se existir). Se o valor for inferior ao tempo mínimo, exiba a 
+    mensagem: “Valor Insuciente”. Considere as variaveis valores/tempos: 
+    R$ 1,00. Tempo 30min. R$ 1,75. Tempo 60min e R$ 3,00. Tempo 120min  -->
+
+    <img src="../img/img.png" alt="calculo">
+    <h1>Parquímetro</h1>
+
+   <p>Valor Depositado R$: <input type="text" id="inValor"></p>
+
+    <p><input type="button" value="Confirmar Depósito" id="confirmar"></p>
+
+    <p id="outTempo"></p>
+    <p id="outTroco"></p>
+
+    <script src="parquimetro.js"></script>
+</body>
+</html>
